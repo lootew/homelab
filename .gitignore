@@ -24,3 +24,6 @@ kubeconfig*
 *.swp
 .DS_Store
 Thumbs.db
+
+# Ansible (ansible-lint installs collections here)
+.ansible/
